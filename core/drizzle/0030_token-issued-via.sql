@@ -1,0 +1,1 @@
+ALTER TABLE "mcp_tokens" ADD COLUMN "issued_via" text;

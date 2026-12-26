@@ -1,0 +1,1 @@
+ALTER TABLE "kb_sources" ADD COLUMN "notes" jsonb;
