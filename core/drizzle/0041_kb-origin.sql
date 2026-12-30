@@ -1,0 +1,1 @@
+ALTER TABLE "kb_sources" ADD COLUMN "origin_asset_id" uuid;
